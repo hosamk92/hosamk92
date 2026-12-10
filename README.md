@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:7C3AED&height=200&section=header&text=Hossam%20Kamal&fontSize=46&fontColor=ffffff&desc=Engineering%20Lead%20%C2%B7%20Backend%20%26%20AI%20Systems&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Hossam Kamal, Engineering Lead, Backend and AI Systems" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:7C3AED&height=200&section=header&text=Hossam%20Kamal&fontSize=46&fontColor=ffffff&desc=Engineering%20Lead%20%7C%20Backend%20and%20AI%20Systems&descSize=18&descAlignY=62" width="100%" alt="Hossam Kamal, Engineering Lead, Backend and AI Systems" />
 
 <div align="center">
 
@@ -21,13 +21,13 @@ class Hossam:
 
 ### ⚡ A few things I'm proud of
 
-|  |  |
-|:--|:--|
-| 💸 **−90% Google Maps API costs** | Graph algorithms over Swvl's station network |
-| 🏨 **~10% → stable** | Rebuilt a core hotel supplier integration |
-| ⚡ **&lt;0.5 s overhead** | Streams the fastest supplier's results first |
-| 🤖 **MCP server** | Flight & hotel inventory for LLM apps, a new sales channel |
-| 👥 **8 engineers** | Lead the team, and stay hands-on in design reviews |
+<table>
+  <tr><td>💸 <b>−90% Google Maps API costs</b></td><td>Graph algorithms over Swvl's station network</td></tr>
+  <tr><td>🏨 <b>~10% → stable</b></td><td>Rebuilt a core hotel supplier integration</td></tr>
+  <tr><td>⚡ <b>&lt;0.5 s overhead</b></td><td>Streams the fastest supplier's results first</td></tr>
+  <tr><td>🤖 <b>MCP server</b></td><td>Flight & hotel inventory for LLM apps, a new sales channel</td></tr>
+  <tr><td>👥 <b>8 engineers</b></td><td>Lead the team, and stay hands-on in design reviews</td></tr>
+</table>
 
 ### 🧭 Journey
 
