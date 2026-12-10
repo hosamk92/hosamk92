@@ -84,8 +84,14 @@
 ## 📊 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hosamk92&show_icons=true&hide_border=true&theme=transparent&title_color=7C3AED&icon_color=7C3AED&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hosamk92&layout=compact&hide_border=true&theme=transparent&title_color=7C3AED" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hosamk92&theme=github_dark" />
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hosamk92&theme=github" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hosamk92&theme=github_dark" />
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hosamk92&theme=github" alt="Top languages by commit" />
+  </picture>
   <br/>
   <img src="https://streak-stats.demolab.com?user=hosamk92&hide_border=true&theme=transparent&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED" alt="GitHub streak" />
 </div>
