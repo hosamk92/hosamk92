@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&duration=3500&pause=900&color=7C3AED&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Hossam+Kamal+%F0%9F%91%8B;Full-stack+%26+backend+engineer;Laravel+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+AI+agents" alt="Hi, I'm Hossam Kamal" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&duration=3500&pause=900&color=7C3AED&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Hossam+Kamal+%F0%9F%91%8B;Full-stack+%26+backend+engineer;Laravel+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+AI+agents" alt="Hi, I'm Hossam Kamal" />
 
 **Software engineer from Cairo 🇪🇬. I build backend platforms, APIs and AI-powered tools, and ship side projects end to end.**
 
